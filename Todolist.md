@@ -2,6 +2,7 @@
 
 - precondition Jacobi
 - SOR JACOBI or  Diagonal preconditioning ? 
+- improve memory usage for larger grid
 
 - fix boundary condition
 
