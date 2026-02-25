@@ -1,9 +1,8 @@
 - Slow time of execution -> find out if it is slow first
 
-- precondition Jacobi
-- SOR JACOBI or  Diagonal preconditioning ? 
-- improve memory usage for larger grid
-
+- GC
+- Coanda effect ? 
+- Apply unmodified cells ( constant ) 
 - fix boundary condition
 
-- start wiki / report
+
