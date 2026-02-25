@@ -1,8 +1,12 @@
 - Slow time of execution -> find out if it is slow first
 
 - GC
-- Coanda effect ? 
-- Apply unmodified cells ( constant ) 
-- fix boundary condition
 
+- Coanda effect ? 
+
+- Apply unmodified cells ( constant ) 
+
+- fix boundary condition P=0
+
+- bin format fix 
 
