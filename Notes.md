@@ -1,3 +1,13 @@
+# 3/03
+1. Conditions limites: 
+-> ajout de 2 Labels : BC et IC (TODO: pour l'instant que IC)
+idée: le json fonctionnerait à l'identique avec des velocityu/v ... 
+      la seule diff est que maintenant SceneObject ajoute un label à ces cellules
+      ensuite -> update Project et advect pour tenir compte de ces nouvelles cellules
+
+
+
+
 # # 25/02
 
 ``1. UpdateVelocity (Project.cpp)
