@@ -11,3 +11,5 @@
 - bin format fix 
 
 - In SemiLagrangian, improve diffusion using cubic polynomial interpolant instead of linear interpolation
+
+- three-stage third-order Runge-Kutta scheme for stable scheme in regions of rigid rotation where RK2 is unstable
