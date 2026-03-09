@@ -14,5 +14,9 @@
 
 - three-stage third-order Runge-Kutta scheme for stable scheme in regions of rigid rotation where RK2 is unstable
 
--Create particules, advect them and visualize in Paraview the particles
+Particle in Cell method:
+
+- Create particules, advect them and visualize in Paraview the particles
+
+- function to extrapolate particle values on the grid and inversly
 
