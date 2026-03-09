@@ -10,3 +10,4 @@
 
 - bin format fix 
 
+- In SemiLagrangian, improve diffusion using cubic polynomial interpolant instead of linear interpolation
